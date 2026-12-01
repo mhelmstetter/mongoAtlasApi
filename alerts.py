@@ -68,7 +68,7 @@ def importAlertConfigs():
         data = sys.stdin.read()
     else:
         data = open( args.alertConfigsInput, 'r').read()
-    #print data
+    #print(data)
     alert_configs = json.loads(data)
     __post_alert_configs(args,alert_configs)
 
